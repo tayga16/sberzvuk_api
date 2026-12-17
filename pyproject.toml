@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zvuk-api"
+version = "0.1.0"
+description = "Dependency-free Python client and CLI for the Zvuk GraphQL API"
+requires-python = ">=3.10"
+license = {text = "Proprietary"}
+
+[project.scripts]
+zvuk-api = "zvuk_api.cli:main"
+
+[tool.setuptools]
+packages = ["zvuk_api"]
+
+[tool.setuptools.package-data]
+zvuk_api = ["operations.json"]

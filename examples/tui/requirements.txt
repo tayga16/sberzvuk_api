@@ -1,0 +1,2 @@
+textual==8.2.8
+python-mpv==1.0.8

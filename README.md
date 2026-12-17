@@ -47,3 +47,7 @@ if tracks:
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+## Лицензия
+
+[MIT](LICENSE).
